@@ -10,6 +10,12 @@ int main()
     return 0;
 }
 void double_the_previous_num(int n){
+    if(n>35 || n<0){
+        return;
+    }
+    if(n==0){
+        return;
+    }
     printf("<");
     int temp=1;
     for(int i=1; i<=n; i++){
